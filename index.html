@@ -3,60 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad - Talento & Desarrollo Comercial</title>
+    <title>Talento & Desarrollo Comercial</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            line-height: 1.6;
-            color: #333;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        h1 { color: #2c3e50; }
-        h2 { color: #34495e; margin-top: 30px; }
-        p { margin: 10px 0; }
-        .date { color: #666; font-style: italic; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4facfe;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+        }
+        .hero {
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: #c0c0c0;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+        }
+        .service {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+        }
+        .service h3 {
+            color: #4facfe;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        .service p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .location {
+            text-align: center;
+            padding: 40px;
+            background: rgba(79, 172, 254, 0.1);
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        .location h2 {
+            color: #4facfe;
+            margin-bottom: 15px;
+        }
+        .location p {
+            color: #c0c0c0;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 50px;
+        }
+        footer a {
+            color: #4facfe;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        .contact-btn {
+            display: inline-block;
+            background: #4facfe;
+            color: #1a1a2e;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 30px;
+            transition: transform 0.3s;
+        }
+        .contact-btn:hover {
+            transform: scale(1.05);
+        }
     </style>
 </head>
 <body>
-    <h1>Política de Privacidad</h1>
-    <p class="date">Última actualización: Junio 2026</p>
+    <div class="container">
+        <header>
+            <div class="logo">Talento & Desarrollo Comercial</div>
+            <p class="tagline">Conectamos empresas con el talento adecuado</p>
+        </header>
 
-    <h2>1. Información que Recopilamos</h2>
-    <p>Talento & Desarrollo Comercial recopila información limitada a través de Facebook Messenger con el único propósito de evaluar candidatos para vacantes laborales. Esta información incluye:</p>
-    <ul>
-        <li>Nombre de perfil de Facebook</li>
-        <li>Mensajes enviados a través de Messenger relacionados con la vacante</li>
-        <li>Información laboral que el candidato decida compartir voluntariamente</li>
-    </ul>
+        <section class="hero">
+            <h1>Soluciones de Reclutamiento</h1>
+            <p>Somos una empresa dedicada a conectar negocios con trabajadores calificados para puestos específicos. Nos especializamos en encontrar el talento ideal para cada vacante, facilitando el proceso de selección para empresas en la región.</p>
+            <a href="https://www.facebook.com/profile.php?id=61576aborea096702" class="contact-btn">Contáctanos en Facebook</a>
+        </section>
 
-    <h2>2. Uso de la Información</h2>
-    <p>La información recopilada se utiliza exclusivamente para:</p>
-    <ul>
-        <li>Evaluar el perfil del candidato para la vacante disponible</li>
-        <li>Proporcionar información sobre oportunidades laborales</li>
-        <li>Coordinar entrevistas presenciales</li>
-    </ul>
+        <section class="services">
+            <div class="service">
+                <h3>Reclutamiento</h3>
+                <p>Evaluamos y filtramos candidatos para asegurar que cumplan con el perfil requerido por cada empresa.</p>
+            </div>
+            <div class="service">
+                <h3>Conexión Directa</h3>
+                <p>Facilitamos el contacto entre empresas que buscan personal y candidatos en búsqueda de empleo.</p>
+            </div>
+            <div class="service">
+                <h3>Asesoría</h3>
+                <p>Orientamos a los candidatos sobre las oportunidades laborales disponibles en su área.</p>
+            </div>
+        </section>
 
-    <h2>3. Protección de Datos</h2>
-    <p>No vendemos, intercambiamos ni transferimos información personal a terceros. La información se mantiene confidencial y se utiliza únicamente para fines de reclutamiento.</p>
+        <section class="location">
+            <h2>Ubicación</h2>
+            <p>Matehuala, San Luis Potosí, México</p>
+        </section>
 
-    <h2>4. Retención de Datos</h2>
-    <p>Los mensajes y datos de conversación se conservan temporalmente durante el proceso de reclutamiento y pueden ser eliminados una vez concluido el proceso de selección.</p>
-
-    <h2>5. Derechos del Usuario</h2>
-    <p>Los usuarios tienen derecho a:</p>
-    <ul>
-        <li>Solicitar información sobre los datos almacenados</li>
-        <li>Solicitar la eliminación de sus datos</li>
-        <li>Dejar de recibir mensajes en cualquier momento</li>
-    </ul>
-
-    <h2>6. Contacto</h2>
-    <p>Para cualquier consulta sobre esta política de privacidad, puede contactarnos a través de nuestra página de Facebook: Talento & Desarrollo Comercial.</p>
-
-    <h2>7. Cambios a Esta Política</h2>
-    <p>Nos reservamos el derecho de actualizar esta política de privacidad en cualquier momento. Los cambios serán efectivos inmediatamente después de su publicación.</p>
+        <footer>
+            <p>&copy; 2026 Talento & Desarrollo Comercial. Todos los derechos reservados.</p>
+            <p style="margin-top: 15px;">
+                <a href="privacy.html">Política de Privacidad</a>
+            </p>
+        </footer>
+    </div>
 </body>
 </html>
